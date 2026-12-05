@@ -1,20 +1,17 @@
-﻿# CineFlux GitHub Pages package
+# CineFlux
 
-Static storefront files for a GitHub Pages project named `cineflux`.
+Official CineFlux editing resources storefront for creators in Ethiopia.
 
-## Expected address
+## Live site
 
-`https://YOUR-GITHUB-USERNAME.github.io/cineflux/`
+[Open the CineFlux store](https://xegayhope-sys.github.io/cineflux/)
 
-The GitHub username determines the address, so replace the placeholder after signing in. This project site is free under GitHub Pages.
+## Orders and payment
 
-## Publish
+The catalogue is being prepared. Product listings will go live after each pack’s files, resale rights, supported software, and ETB price have been confirmed.
 
-1. Create a **public** GitHub repository named `cineflux` (Pages on GitHub Free requires a public repository).
-2. Upload the contents of this folder to the repository root, including `.github/workflows/pages.yml` and `.nojekyll`.
-3. In repository **Settings → Pages**, set the source to **GitHub Actions**.
-4. The included workflow publishes the site when its files are pushed to `main`. GitHub shows the final URL under Settings → Pages and in the workflow run.
+For now, orders are handled manually. Contact details and Telebirr/CBE instructions are on the live site. Payment is checked before digital files are delivered; there is no automatic checkout or instant download unlock.
 
-The website uses the existing CineFlux Cloudflare Worker for product data and checkout. The Worker source in the accompanying CineFlux deploy package includes GitHub Pages CORS support; redeploy that Worker update before expecting checkout from the GitHub Pages address to work. Chapa merchant configuration and approved products are still required for paid orders. The current catalog intentionally contains no live items.
+## Project notes
 
-Do not upload product archives, secret keys, `.env` files, or customer/order data into this public repository.
+This public repository contains the storefront code only. Product archives, customer/order records, and payment service secrets must remain private. GitHub Pages serves the static storefront at the free `github.io` address.
